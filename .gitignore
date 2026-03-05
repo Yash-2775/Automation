@@ -1,0 +1,28 @@
+# Build outputs
+target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+mvn_log.txt
+mvn_output.txt
+
+# Configuration files with sensitive data
+src/test/resources/config.properties
+
+# Test outputs
+surefire-reports/
+testng-results.xml
+testng-failed.xml
+
+# Temporary files
+*.tmp
+*.swp
